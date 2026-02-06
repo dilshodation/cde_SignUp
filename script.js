@@ -25,16 +25,19 @@ bt.onclick = function () {
     else {
         hh3.textContent = `Correct`
     }
-    if (inp4.value == ``) {
-        let hh4 = document.getElementById(`hh4`).textContent = `Error `
+    if (inp4.value == `008`) {
+        let hh4 = document.getElementById(`hh4`).textContent = `Correct `
     }
     else {
-        hh4.textContent = `Correct`
+        hh4.textContent = `Error`
     }
-    if (inp5.value == ``) {
-        let hh5 = document.getElementById(`hh5`).textContent = `Error `
+    if (inp5.value == `008`) {
+        let hh5 = document.getElementById(`hh5`).textContent = `Correct`
     }
-    else {
-        hh5.textContent = `Correct` 
-    }
+ else if(inp5.value ==  ``){
+    hh5.textContent = `Error`
+ }
+ else{
+    hh5.textContent = `Passwords do not match`
+ }
 }
